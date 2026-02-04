@@ -1,0 +1,46 @@
+// Place your key bindings in this file to override the defaultsauto[]
+[
+  {
+    "key": "space",
+    "command": "workbench.action.quickOpen",
+    "when": "!editorTextFocus && !inputFocus || editorTextFocus && vim.active && vim.mode == 'Normal'"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "-workbench.action.quickOpen"
+  },
+  {
+    "key": "ctrl+alt+a",
+    "command": "workbench.action.tasks.test"
+  },
+  {
+    "key": "shift+alt+e",
+    "command": "git.merge"
+  },
+  {
+    "key": "shift+alt+s",
+    "command": "git.pull"
+  },
+  {
+    "key": "shift+alt+/",
+    "command": "editor.action.blockComment",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "shift+alt+a",
+    "command": "-editor.action.blockComment",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "shift+alt+a",
+    "command": "git.checkout"
+  },
+  {
+    "key": "shift+alt+w",
+    "command": "git.push"
+  },
+  {
+    "key": "shift+alt+d",
+    "command": "git.branch"
+  }
+]
