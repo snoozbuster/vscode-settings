@@ -35,7 +35,6 @@
     "vim.highlightedyank.enable": true,
     "editor.accessibilitySupport": "off",
     "diffEditor.ignoreTrimWhitespace": false,
-    "eslint.useFlatConfig": false,
     "editor.minimap.enabled": false,
     "workbench.iconTheme": "vscode-icons",
     "editor.formatOnSave": true,
@@ -55,5 +54,6 @@
     "[css]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
-    "livePreview.notifyOnOpenLooseFile": false
+    "livePreview.notifyOnOpenLooseFile": false,
+    "window.confirmBeforeClose": "keyboardOnly",
 }
